@@ -141,7 +141,7 @@ a {
 }
 
 .project-panel {
-    background-color: var(--primary-color);
+    background-color: var(--primary-colour);
     overflow: hidden;
     z-index: inherit;
 
@@ -218,8 +218,10 @@ a {
 }
 
 .img-fluid{
-    max-width:100%;
-    height:auto
+    max-width: 100%;
+    height: auto;
+    min-width: 100%;
+    min-height: 100%;
 }
 
 .img-thumbnail{
@@ -309,6 +311,13 @@ a {
 .load-fade {
     animation: fade 2s linear;
     animation-fill-mode: forwards;
+}
+
+a .url {
+}
+
+a .url:hover {
+    font-weight: 500;
 }
 
 /* Animations */
