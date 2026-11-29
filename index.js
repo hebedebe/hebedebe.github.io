@@ -24,7 +24,11 @@ if (typeof screen.orientation !== 'undefined') {
     parallax(3, "textures/parallax/city/3.webp")
     parallax(2, "textures/parallax/city/2.webp")
     parallax(1, "textures/parallax/city/1.webp")
-    jQuery(window).trigger('resize').trigger('scroll');
+    
+    var parallaxSliders = document.getElementsByClassName("parallax-slider")
+    for (let slider in parallaxSliders) {
+        slider.alt = ""
+    }
 } else { 
     //we are on mobile
     $('main').style.background = "auto";
