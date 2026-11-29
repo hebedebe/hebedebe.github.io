@@ -3,11 +3,11 @@ const iosFix = false;
 const androidDisabled = true;
 const androidFix = false;
 
-function parallax(layer, path) {
+function parallax(layer, speed, path) {
     $('.parallax-window.layer'+layer).parallax(
         {
             imageSrc: path, 
-            speed: layer*0.1, 
+            speed: speed, 
             androidDisabled: androidDisabled, 
             androidFix: androidFix, 
             iosDisabled: iosDisabled, 
@@ -19,16 +19,14 @@ function parallax(layer, path) {
 
 if (typeof screen.orientation !== 'undefined') { 
     //we are on desktop
-    parallax(5, "textures/parallax/city/5.webp")
-    parallax(4, "textures/parallax/city/4.webp")
-    parallax(3, "textures/parallax/city/3.webp")
-    parallax(2, "textures/parallax/city/2.webp")
-    parallax(1, "textures/parallax/city/1.webp")
+    parallax(5, 1, "textures/parallax/city/5.webp")
+    parallax(4, 0.8, "textures/parallax/city/4.webp")
+    parallax(3, 0.6, "textures/parallax/city/3.webp")
+    parallax(2, 0.4, "textures/parallax/city/2.webp")
+    parallax(1, 0.2, "textures/parallax/city/1.webp")
+
+    jQuery(window).trigger('resize').trigger('scroll');
     
-    var parallaxSliders = document.getElementsByClassName("parallax-slider")
-    for (let slider in parallaxSliders) {
-        slider.alt = ""
-    }
 } else { 
     //we are on mobile
     $('main').style.background = "auto";
