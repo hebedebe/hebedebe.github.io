@@ -313,11 +313,12 @@ a {
     animation-fill-mode: forwards;
 }
 
-a .url {
+.url {
+    transition: color 0.2s ease;
 }
 
-a .url:hover {
-    font-weight: 500;
+.url:hover {
+    color: seagreen;
 }
 
 /* Animations */
