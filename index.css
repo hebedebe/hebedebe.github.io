@@ -8,6 +8,11 @@
     --text-colour: white;
 }
 
+::selection {
+    background-color: var(--primary-colour);
+    color: white;
+}
+
 /* Tags */
 body {
     background: var(--primary-colour);
