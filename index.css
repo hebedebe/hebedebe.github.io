@@ -321,6 +321,18 @@ a {
     color: seagreen;
 }
 
+.footer-container {
+    display:flex;
+    gap: 16px;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.footer-box {
+    flex: 1;
+    background: transparent;
+}
+
 /* Animations */
 @keyframes fade {
     0% { opacity: 1;}
